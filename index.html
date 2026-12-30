@@ -184,22 +184,23 @@
   }
   /* Panah lokasi (riwayat pendidikan) */
   .map-link{
-    flex:none; align-self:center; min-height:38px; width:76px;
-    display:inline-flex; flex-direction:column-reverse; align-items:center; gap:.15rem;
-    padding:.45rem .5rem; text-decoration:none; text-align:center;
+    flex:none; align-self:center; width:84px;
+    display:inline-flex; flex-direction:column-reverse; align-items:center; gap:.4rem;
+    padding:0; text-decoration:none; text-align:center;
     font-family:"JetBrains Mono",monospace; font-weight:700;
-    font-size:.62rem; letter-spacing:.04em; text-transform:uppercase;
-    line-height:1; color:var(--ink);
-    background:var(--card); border:2px solid var(--ink);
-    box-shadow:3px 3px 0 var(--ink);
-    transition:transform .15s, box-shadow .15s, background .15s;
+    font-size:.6rem; letter-spacing:.04em; text-transform:uppercase;
+    line-height:1.2; color:var(--ink); white-space:nowrap;
   }
   .map-link .map-arrow{
+    width:36px; height:36px; display:grid; place-items:center;
+    background:var(--card); border:2px solid var(--ink);
+    box-shadow:3px 3px 0 var(--ink);
     font-family:"Bricolage Grotesque",sans-serif; font-weight:800;
-    font-size:1rem; color:var(--red);
+    font-size:1rem; line-height:1; color:var(--red);
+    transition:transform .15s, box-shadow .15s, background .15s;
   }
-  .map-link:hover{background:var(--gold); transform:translate(-2px,-2px); box-shadow:5px 5px 0 var(--ink)}
-  .map-link:active{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
+  .map-link:hover .map-arrow{background:var(--gold); transform:translate(-2px,-2px); box-shadow:5px 5px 0 var(--ink)}
+  .map-link:active .map-arrow{transform:translate(2px,2px); box-shadow:1px 1px 0 var(--ink)}
   .map-link:focus-visible{outline:3px solid var(--navy); outline-offset:3px}
   @media(max-width:520px){
     .row{gap:.9rem}
@@ -379,8 +380,8 @@
     <ol class="ledger">
       <li><div class="row"><div class="row-body">
         <span class="years">2011 – 2012</span>
-        <h3>TK Aisyiyah</h3>
-      </div><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=TK+Aisyiyah+Tolitoli" target="_blank" rel="noopener" aria-label="Lihat lokasi TK Aisyiyah di Google Maps" title="Lihat lokasi di Google Maps"><span>Lihat lokasi</span><span class="map-arrow" aria-hidden="true">↗</span></a></div></li>
+        <h3>TK Aisyiyah Tolitoli</h3>
+      </div><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=TK+Aisyiyah+Tolitoli" target="_blank" rel="noopener" aria-label="Lihat lokasi TK Aisyiyah Tolitoli di Google Maps" title="Lihat lokasi di Google Maps"><span>Lihat lokasi</span><span class="map-arrow" aria-hidden="true">↗</span></a></div></li>
       <li><div class="row"><div class="row-body">
         <span class="years">2012 – 2018</span>
         <h3>SDN 5 Tolitoli</h3>
