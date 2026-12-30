@@ -171,6 +171,23 @@
   @media (prefers-color-scheme: dark){ .tags li.hot{background:var(--blue-2); border-color:var(--blue-2)} }
 
 
+
+  /* Proyek */
+  .project{
+    display:flex; align-items:center; gap:1.1rem; text-decoration:none;
+    background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:1.3rem;
+    transition:transform .15s, border-color .15s;
+  }
+  .project:hover{transform:translateY(-2px); border-color:var(--blue-2)}
+  .project .ic{flex:none; width:56px; height:56px; border-radius:16px; display:grid; place-items:center; color:#fff; background:linear-gradient(135deg,#1b5bd7,#123a8a)}
+  .project .ic svg{width:28px;height:28px}
+  .project .k{display:block; font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--red); margin-bottom:.15rem}
+  .project h3{margin:0; font-family:"Archivo",sans-serif; font-weight:800; font-size:1.15rem; line-height:1.35}
+  .project p{margin:.25rem 0 0; color:var(--muted); font-size:.95rem}
+  .project .url{display:block; margin-top:.45rem; font-family:"JetBrains Mono",monospace; font-size:.82rem; font-weight:700; color:var(--blue); word-break:break-all}
+  .project .arrow{margin-left:auto; color:var(--muted); font-weight:800; flex:none}
+  @media(max-width:520px){ .project{padding:1.1rem} .project .ic{width:48px;height:48px} }
+
   /* Minat */
   .interests{display:grid; gap:1rem; grid-template-columns:repeat(2,1fr)}
   @media(min-width:760px){ .interests{grid-template-columns:repeat(5,1fr)} }
@@ -225,6 +242,7 @@
     <a href="#keahlian">Keahlian</a>
     <a href="#organisasi">Organisasi</a>
     <a href="#magang">Magang</a>
+    <a href="#proyek">Proyek</a>
     <a href="#minat">Minat</a>
     <a href="#kontak">Kontak</a>
   </nav>
@@ -383,8 +401,24 @@
     </ol>
   </section>
 
+  <section id="proyek" aria-labelledby="proyek-h">
+    <h2 id="proyek-h"><span class="no">06</span>Proyek</h2>
+    <a class="project" href="https://4ry1sky.github.io/cafeku-palu" target="_blank" rel="noopener">
+      <span class="ic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+      </span>
+      <span>
+        <span class="k">Versi Web</span>
+        <h3>CafeKu (Palu)</h3>
+        <p>Aplikasi daftar kafe di Palu dengan pencarian, favorit, peta, dan filter harga.</p>
+        <span class="url">4ry1sky.github.io/cafeku-palu</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+  </section>
+
   <section id="minat" aria-labelledby="minat-h">
-    <h2 id="minat-h"><span class="no">06</span>Minat</h2>
+    <h2 id="minat-h"><span class="no">07</span>Minat</h2>
     <div class="interests">
       <article class="interest">
         <span class="k k-red">Anime</span>
@@ -410,7 +444,7 @@
   </section>
 
   <section id="kontak" aria-labelledby="kontak-h">
-    <h2 id="kontak-h"><span class="no">07</span>Kontak</h2>
+    <h2 id="kontak-h"><span class="no">08</span>Kontak</h2>
     <div class="contacts">
       <a class="contact" href="https://instagram.com/aris_ky30" target="_blank" rel="noopener">
         <span class="ic ic-ig">
